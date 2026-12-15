@@ -1,4 +1,4 @@
-/* Amal Academy — page behaviour. No dependencies. */
+/* Masar Academy — page behaviour. No dependencies. */
 (function () {
   'use strict';
 
