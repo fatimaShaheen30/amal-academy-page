@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسار أكاديمي — مهارات رقمية عملية، بالعربية والإنجليزية</title>
+  <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
+<meta name="description" content="مسار أكاديمي مدرسة أونلاين في القاهرة تعلّم التصميم والبيانات والتسويق والواجهات الأمامية للبالغين الناطقين بالعربية. دفعات من ستة أسابيع، ودروس مسجلة، ومرشد لكل متعلم.">
+<meta property="og:title" content="مسار أكاديمي — مهارات رقمية عملية، القاهرة">
+<meta property="og:description" content="دفعات من ستة أسابيع، ودروس مسجلة، ومرشد لكل متعلم. بالعربية والإنجليزية.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141F3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&amp;family=Inter+Tight:wght@100..900&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script src="../assets/js/main.js" defer></script>
+<link rel="alternate" hreflang="en" href="https://fatimashaheen30.github.io/amal-academy-page/">
+<link rel="alternate" hreflang="ar" href="https://fatimashaheen30.github.io/amal-academy-page/ar/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+[dir="rtl"] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] .hero__title,[dir="rtl"] .section__title{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0;line-height:1.3}
+[dir="rtl"] .hero__title{line-height:1.25}
+[dir="rtl"] .kicker,[dir="rtl"] .tag,[dir="rtl"] .btn,[dir="rtl"] .chip,[dir="rtl"] .plan__badge,[dir="rtl"] .cohort-card__label{letter-spacing:0;text-transform:none}
+[dir="rtl"] .skip{left:auto;right:-9999px}
+[dir="rtl"] .skip:focus{right:1rem;left:auto}
+[dir="rtl"] select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.4 6 6.4 11 1.4' fill='none' stroke='%23233b53' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:11px 7px;background-position:1rem 50%;padding-left:2.2rem}
+[dir="rtl"] .acc__num,[dir="rtl"] .course__level,[dir="rtl"] .course__price{letter-spacing:0}
+[dir="rtl"] .checklist li{padding-left:0;padding-right:28px}
+[dir="rtl"] .checklist li::before{left:auto;right:0}
+[dir="rtl"] .lessons li{padding-left:0;padding-right:1.1rem}
+[dir="rtl"] .lessons li::before{left:auto;right:0}
+[dir="rtl"] .quote{border-left:0;border-right:3px solid var(--accent);padding:var(--s2) var(--s5) var(--s2) 0}
+</style>
+<script>
+(function(){
+  function label(n){if(n<=2)return 'دورة';if(n>=3&&n<=10)return 'دورات';return 'دورة';}
+  function fix(){var r=document.getElementById('results');if(!r)return;var n=parseInt(r.textContent,10);if(isNaN(n))return;var t=n+' '+label(n);if(r.textContent!==t)r.textContent=t;}
+  document.addEventListener('input',function(){setTimeout(fix,0);},true);
+  document.addEventListener('click',function(){setTimeout(fix,0);},true);
+  if(document.readyState!=='loading')setTimeout(fix,0);else document.addEventListener('DOMContentLoaded',function(){setTimeout(fix,0);});
+})();
+</script></head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header" id="site-header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="مسار أكاديمي، إلى أعلى الصفحة">
+      <img src="../assets/img/logo.svg" alt="" height="40" style="display:block;height:40px;width:auto" decoding="async">
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+<a href="../index.html" hreflang="en" lang="en">EN</a>
+      <a href="#courses">الدورات</a>
+      <a href="#curriculum">المنهج</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--accent btn--sm" href="#enrol">قدّم</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="visually-hidden">القائمة</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="kicker">القاهرة · أونلاين · دفعة جديدة كل ستة أسابيع</p>
+        <h1 class="hero__title" id="hero-title">تعلّم المهارة.<br><em>ثم أثبتها</em><br>بعمل حقيقي يخرج للناس.</h1>
+        <p class="hero__lede">مسار أكاديمي ينظّم دفعات أونلاين مدتها ستة أسابيع في التصميم والبيانات والتسويق والواجهات الأمامية. جلستان مباشرتان أسبوعياً، مسجلتان حتى تتابع مع وظيفتك، ومرشد يقرأ كل مشروع تسلّمه.</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#courses">تصفّح الدورات</a>
+          <a class="btn btn--ghost" href="#curriculum">شاهد المنهج</a>
+        </div>
+        <ul class="hero__proof">
+          <li><strong>6,400</strong> متعلم منذ 2019</li>
+          <li><strong>92%</strong> يكملون دفعتهم</li>
+          <li><strong>48</strong> مرشداً يعملون فعلاً</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="hero__figure">
+          <img src="https://images.pexels.com/photos/34210168/pexels-photo-34210168.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1000&amp;h=1250" alt="كتاب مفتوح وحامل أقلام ودفتر على مكتب خشبي دافئ." width="1000" height="1250">
+        </figure>
+        <div class="cohort-card">
+          <p class="cohort-card__label">الدفعة القادمة</p>
+          <p class="cohort-card__date">الأحد 11 يناير</p>
+          <p class="cohort-card__meta">أساسيات تصميم المنتجات · بقي 6 مقاعد من 24</p>
+          <div class="cohort-card__bar" role="img" aria-label="المقاعد: 18 من 24 محجوزة"><span style="width:75%"></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="stats" aria-label="الأكاديمية في سطور">
+        <div><dt>دفعات نظّمناها</dt><dd><span class="count" data-count="38">0</span></dd></div>
+        <div><dt>ساعات دروس مسجلة</dt><dd><span class="count" data-count="410">0</span>+</dd></div>
+        <div><dt>مشروعات صححها مرشد</dt><dd><span class="count" data-count="12400">0</span>+</dd></div>
+        <div><dt>لغة التدريس</dt><dd>العربية والإنجليزية</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="courses-title">ست دورات، وطريقة واحدة</h2>
+          <p class="section__note">كل دورة مبنية بالطريقة نفسها: درس قصير، ثم مهمة تنفذها في الأسبوع نفسه، ثم تصحيح مكتوب من مرشد. لا شيء يصححه جهاز.</p>
+        </div>
+        <div class="filters">
+          <div class="chips" role="group" aria-label="تصفية الدورات حسب المسار">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">الكل</button>
+            <button class="chip" type="button" data-filter="design" aria-pressed="false">تصميم</button>
+            <button class="chip" type="button" data-filter="data" aria-pressed="false">بيانات</button>
+            <button class="chip" type="button" data-filter="marketing" aria-pressed="false">تسويق</button>
+            <button class="chip" type="button" data-filter="frontend" aria-pressed="false">واجهات أمامية</button>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">ابحث في الدورات</span>
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <input type="search" id="course-search" placeholder="ابحث عن دورة أو أداة" autocomplete="off">
+          </label>
+        </div>
+      </div>
+
+      <p class="results" id="results" aria-live="polite">6 دورات</p>
+
+      <ul class="courses" id="course-list">
+        <li class="course" data-cat="design" data-title="product design foundations figma research ui">
+          <div class="course__top">
+            <span class="tag tag--design">تصميم</span>
+            <span class="course__level">مبتدئ</span>
+          </div>
+          <h3 class="course__title">أساسيات تصميم المنتجات</h3>
+          <p class="course__blurb">بحث وتخطيط أولي وتنسيق ونموذج قابل للنقر — الأشياء الأربعة التي يطلبها عمل التصميم للمبتدئين فعلاً.</p>
+          <dl class="course__meta">
+            <div><dt>المدة</dt><dd>6 أسابيع</dd></div>
+            <div><dt>الجهد</dt><dd>5 ساعات أسبوعياً</dd></div>
+            <div><dt>المرشد</dt><dd>مريم فؤاد</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">4,800 <span>ج.م</span></p>
+            <button class="course__cta" type="button" data-course="أساسيات تصميم المنتجات">سجّل <span aria-hidden="true">←</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="design" data-title="figma handoff design system components ui kit">
+          <div class="course__top">
+            <span class="tag tag--design">تصميم</span>
+            <span class="course__level">متوسط</span>
+          </div>
+          <h3 class="course__title">من فيجما إلى التسليم للمطوّر</h3>
+          <p class="course__blurb">المكوّنات والمتغيّرات والتنسيق التلقائي، وملف تسليم يستطيع المطوّر البناء منه دون سؤال واحد.</p>
+          <dl class="course__meta">
+            <div><dt>المدة</dt><dd>4 أسابيع</dd></div>
+            <div><dt>الجهد</dt><dd>4 ساعات أسبوعياً</dd></div>
+            <div><dt>المرشد</dt><dd>مريم فؤاد</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">3,200 <span>ج.م</span></p>
+            <button class="course__cta" type="button" data-course="من فيجما إلى التسليم للمطوّر">سجّل <span aria-hidden="true">←</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="data" data-title="data analysis spreadsheets excel sheets dashboards charts">
+          <div class="course__top">
+            <span class="tag tag--data">بيانات</span>
+            <span class="course__level">مبتدئ</span>
+          </div>
+          <h3 class="course__title">تحليل البيانات بالجداول</h3>
+          <p class="course__blurb">نظّف ملفاً مُصدَّراً ومليئاً بالفوضى، وابنِ لوحة يفهمها القارئ في عشر ثوانٍ، واكتب الجمل الثلاث التي تشرحها.</p>
+          <dl class="course__meta">
+            <div><dt>المدة</dt><dd>6 أسابيع</dd></div>
+            <div><dt>الجهد</dt><dd>5 ساعات أسبوعياً</dd></div>
+            <div><dt>المرشد</dt><dd>حسن أمين</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">4,200 <span>ج.م</span></p>
+            <button class="course__cta" type="button" data-course="تحليل البيانات بالجداول">سجّل <span aria-hidden="true">←</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="data" data-title="sql analysts queries joins databases reporting">
+          <div class="course__top">
+            <span class="tag tag--data">بيانات</span>
+            <span class="course__level">متوسط</span>
+          </div>
+          <h3 class="course__title">SQL للمحللين</h3>
+          <p class="course__blurb">استخدم select وjoin وgroup وwindow على مستودع بيانات حقيقي، ثم أجب عن ستة أسئلة يسألها من يوظّف محللاً.</p>
+          <dl class="course__meta">
+            <div><dt>المدة</dt><dd>5 أسابيع</dd></div>
+            <div><dt>الجهد</dt><dd>5 ساعات أسبوعياً</dd></div>
+            <div><dt>المرشد</dt><dd>حسن أمين</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">4,600 <span>ج.م</span></p>
+            <button class="course__cta" type="button" data-course="SQL للمحللين">سجّل <span aria-hidden="true">←</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="marketing" data-title="performance marketing ads meta google analytics campaigns">
+          <div class="course__top">
+            <span class="tag tag--marketing">تسويق</span>
+            <span class="course__level">مبتدئ</span>
+          </div>
+          <h3 class="course__title">التسويق القائم على الأداء</h3>
+          <p class="course__blurb">الميزانيات والجماهير واختبار المحتوى، وتقرير يقرأه العميل فعلاً. وأدر حملة حقيقية بميزانية 3,000 ج.م.</p>
+          <dl class="course__meta">
+            <div><dt>المدة</dt><dd>6 أسابيع</dd></div>
+            <div><dt>الجهد</dt><dd>6 ساعات أسبوعياً</dd></div>
+            <div><dt>المرشد</dt><dd>دينا السيد</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">5,100 <span>ج.م</span></p>
+            <button class="course__cta" type="button" data-course="التسويق القائم على الأداء">سجّل <span aria-hidden="true">←</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="frontend" data-title="front-end foundations html css javascript responsive accessibility">
+          <div class="course__top">
+            <span class="tag tag--frontend">واجهات أمامية</span>
+            <span class="course__level">مبتدئ</span>
+          </div>
+          <h3 class="course__title">أساسيات الواجهات الأمامية</h3>
+          <p class="course__blurb">HTML صحيح الدلالة، وتنسيق CSS حديث، وقدر من JavaScript يكفي لبناء صفحة متجاوبة تصمد عند 360 بكسل.</p>
+          <dl class="course__meta">
+            <div><dt>المدة</dt><dd>10 أسابيع</dd></div>
+            <div><dt>الجهد</dt><dd>6 ساعات أسبوعياً</dd></div>
+            <div><dt>المرشد</dt><dd>يوسف كريم</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">6,400 <span>ج.م</span></p>
+            <button class="course__cta" type="button" data-course="أساسيات الواجهات الأمامية">سجّل <span aria-hidden="true">←</span></button>
+          </div>
+        </li>
+      </ul>
+
+      <p class="empty" id="empty" hidden>لا توجد دورة تطابق بحثك. جرّب «تصميم» أو «SQL» أو «إعلانات»، أو <button type="button" class="linkish" id="clear-search">امسح عوامل التصفية</button>.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="curriculum" aria-labelledby="curriculum-title">
+    <div class="wrap split">
+      <div class="split__aside">
+        <h2 class="section__title" id="curriculum-title">كيف تبدو الدفعة من الداخل</h2>
+        <p class="section__note">هذا مخطط دورة أساسيات تصميم المنتجات. وكل دورة تسير على الشكل نفسه: درس، ثم مهمة، ثم تصحيح، ثم تكرار.</p>
+        <ul class="facts">
+          <li><strong>4</strong> وحدات</li>
+          <li><strong>11</strong> درساً</li>
+          <li><strong>2</strong> مشروع مصحح</li>
+          <li><strong>2</strong> جلستان مباشرتان أسبوعياً</li>
+        </ul>
+        <a class="btn btn--ghost btn--sm" href="#enrol">اطلب المخطط الكامل</a>
+      </div>
+
+      <div class="accordion" id="curriculum-accordion">
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="true" aria-controls="acc-1" id="acc-1-btn">
+              <span class="acc__num">01</span>
+              <span class="acc__label">البحث وتحديد المشكلة</span>
+              <span class="acc__meta">درسان · مشروع واحد</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-1" role="region" aria-labelledby="acc-1-btn">
+            <ul class="lessons">
+              <li><span>مقابلة خمسة مستخدمين دون توجيه إجاباتهم</span><span>38 دقيقة</span></li>
+              <li><span>تحويل الملاحظات إلى صياغة للمشكلة</span><span>44 دقيقة</span></li>
+            </ul>
+            <p class="acc__task"><strong>المهمة:</strong> اكتب موجزاً من صفحة واحدة لمشروع محلي حقيقي، مع الأدلة التي بنيته عليها.</p>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="acc-2" id="acc-2-btn">
+              <span class="acc__num">02</span>
+              <span class="acc__label">أنظمة التنسيق والخطوط والألوان</span>
+              <span class="acc__meta">4 دروس</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-2" role="region" aria-labelledby="acc-2-btn" hidden>
+            <ul class="lessons">
+              <li><span>مقياس مسافات تستطيع الدفاع عنه</span><span>41 دقيقة</span></li>
+              <li><span>الجمع بين خطين دون إدمان على الخطوط</span><span>52 دقيقة</span></li>
+              <li><span>التباين: بالقياس لا بالعين</span><span>36 دقيقة</span></li>
+              <li><span>بناء الصفحة عند 360 بكسل أولاً</span><span>47 دقيقة</span></li>
+            </ul>
+            <p class="acc__task"><strong>المهمة:</strong> أعد بناء شاشة واحدة من موقع يعجبك، ثم غيّر ثلاثة أشياء وبرّر كل تغيير.</p>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="acc-3" id="acc-3-btn">
+              <span class="acc__num">03</span>
+              <span class="acc__label">بناء نموذج تفاعلي في فيجما</span>
+              <span class="acc__meta">3 دروس</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-3" role="region" aria-labelledby="acc-3-btn" hidden>
+            <ul class="lessons">
+              <li><span>المكوّنات والمتغيّرات والخصائص</span><span>55 دقيقة</span></li>
+              <li><span>مسارات قابلة للنقر تختبر قراراً</span><span>40 دقيقة</span></li>
+              <li><span>إدارة اختبار استخدام مع خمسة أشخاص</span><span>49 دقيقة</span></li>
+            </ul>
+            <p class="acc__task"><strong>المهمة:</strong> اختبر نموذجك مع خمسة أشخاص وسلّم التغييرات الثلاثة التي أجريتها بسببه.</p>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="acc-4" id="acc-4-btn">
+              <span class="acc__num">04</span>
+              <span class="acc__label">التسليم والتصحيح وملف الأعمال</span>
+              <span class="acc__meta">درسان · مشروع واحد</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-4" role="region" aria-labelledby="acc-4-btn" hidden>
+            <ul class="lessons">
+              <li><span>كتابة تسليم يستطيع المطوّر البناء منه</span><span>43 دقيقة</span></li>
+              <li><span>تقديم العمل في جلسة تصحيح مدتها 20 دقيقة</span><span>31 دقيقة</span></li>
+            </ul>
+            <p class="acc__task"><strong>المهمة:</strong> دراسة حالة من ثلاث صفحات، مكتوبة لمن يملك تسعين ثانية فقط.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mentors" aria-labelledby="mentors-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="mentors-title">من يصحح عملك</h2>
+          <p class="section__note">المرشدون أشخاص يعملون في المجال الآن، في القاهرة أو عن بُعد لشركات خارج مصر. ويأخذ كل مرشد ثمانية متعلمين كحد أقصى في الدفعة.</p>
+        </div>
+      </div>
+      <ul class="mentors">
+        <li class="mentor">
+          <img src="../assets/img/mentor-mariam.svg" alt="حروف اسم مريم فؤاد الأولى: MF." width="800" height="800" loading="lazy">
+          <h3 class="mentor__name">مريم فؤاد</h3>
+          <p class="mentor__role">مصممة منتجات في التكنولوجيا المالية · 9 سنوات</p>
+          <p class="mentor__line">تعلّم التصميم وفيجما. وتقرأ كل مشروع مرتين قبل أن تكتب التصحيح.</p>
+        </li>
+        <li class="mentor">
+          <img src="../assets/img/mentor-hassan.svg" alt="حروف اسم حسن أمين الأولى: HA." width="800" height="800" loading="lazy">
+          <h3 class="mentor__name">حسن أمين</h3>
+          <p class="mentor__role">رئيس تحليلات في الخدمات اللوجستية · 11 سنة</p>
+          <p class="mentor__line">يعلّم الجداول وSQL. ويرى أن الرسم البياني بلا جملة تشرحه رسم فاشل.</p>
+        </li>
+        <li class="mentor">
+          <img src="../assets/img/mentor-dina.svg" alt="حروف اسم دينا السيد الأولى: DS." width="800" height="800" loading="lazy">
+          <h3 class="mentor__name">دينا السيد</h3>
+          <p class="mentor__role">مسوّقة نمو في التجارة المباشرة · 7 سنوات</p>
+          <p class="mentor__line">تعلّم التسويق القائم على الأداء. وتقضي جلستك الأولى على جدول الميزانية لا على الإعلانات.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="section__head section__head--center">
+        <h2 class="section__title" id="pricing-title">ادفع لكل دورة، أو انضم إلى الأكاديمية كلها</h2>
+        <p class="section__note">الأسعار بالجنيه المصري. وتقسيط على ثلاثة أشهر دون أي زيادة. ولا شيء يتجدد من تلقاء نفسه.</p>
+        <div class="toggle" role="group" aria-label="مدة الدفع">
+          <button class="toggle__btn is-active" type="button" data-period="monthly" aria-pressed="true">شهري</button>
+          <button class="toggle__btn" type="button" data-period="annual" aria-pressed="false">سنوي <span class="toggle__save">وفّر 20%</span></button>
+        </div>
+      </div>
+
+      <div class="plans">
+        <div class="plan">
+          <p class="plan__label">دورة واحدة</p>
+          <p class="plan__price"><span class="plan__amount">4,800</span> <span class="plan__unit">ج.م، مرة واحدة</span></p>
+          <p class="plan__note">دفعة واحدة، ومرشد واحد، ومشروع واحد مصحح لملف الأعمال.</p>
+          <ul class="plan__list">
+            <li>ستة أسابيع من الجلسات المباشرة</li>
+            <li>التسجيلات متاحة اثني عشر شهراً</li>
+            <li>مشروعان مصححان</li>
+            <li>شهادة عند الإتمام</li>
+          </ul>
+          <a class="btn btn--ghost btn--full" href="#enrol">اختر دورة</a>
+        </div>
+
+        <div class="plan plan--featured">
+          <p class="plan__badge">الأكثر اختياراً</p>
+          <p class="plan__label">عضوية كاملة</p>
+          <p class="plan__price"><span class="plan__amount" data-monthly="2,900" data-annual="2,320">2,900</span> <span class="plan__unit">ج.م / شهرياً</span></p>
+          <p class="plan__note" data-monthly="أوقف في أي شهر، واحتفظ بكل تسجيل فتحته." data-annual="تُحصّل مرة في السنة بقيمة 27,840 ج.م. وشهران مجاناً.">أوقف في أي شهر، واحتفظ بكل تسجيل فتحته.</p>
+          <ul class="plan__list">
+            <li>كل الدورات، وكل الدفعات</li>
+            <li>أولوية في المقاعد قبل أسبوعين</li>
+            <li>مراجعة شهرية لملف أعمالك مع مرشد</li>
+            <li>قناة خاصة بفرص العمل</li>
+          </ul>
+          <a class="btn btn--accent btn--full" href="#enrol">انضم إلى الأكاديمية</a>
+        </div>
+
+        <div class="plan">
+          <p class="plan__label">الشركات</p>
+          <p class="plan__price"><span class="plan__amount">3,900</span> <span class="plan__unit">ج.م / مقعد</span></p>
+          <p class="plan__note">خمسة مقاعد أو أكثر، بفاتورة بالجنيه أو بالدولار.</p>
+          <ul class="plan__list">
+            <li>أي دورة في الكتالوج</li>
+            <li>تقرير تقدم مشترك للمدير</li>
+            <li>ورشة خاصة كل ثلاثة أشهر</li>
+            <li>تدريب بالعربية أو بالإنجليزية</li>
+          </ul>
+          <a class="btn btn--ghost btn--full" href="#enrol">كلمنا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="stories-title">ماذا يفعل المتعلمون بعد الدورة</h2>
+          <p class="section__note">ثلاثة من 6,400. الأسماء بإذن أصحابها.</p>
+        </div>
+      </div>
+      <ul class="quotes">
+        <li class="quote">
+          <p class="quote__text">«كان ملف أعمالي شاشات بلا تفكير وراءها. أسابيع التصحيح كانت غير مريحة، وهي السبب في أنني وصلت إلى المقابلة.»</p>
+          <p class="quote__by">سلمى ر. · أساسيات تصميم المنتجات · مصممة مبتدئة الآن في وكالة بالقاهرة</p>
+        </li>
+        <li class="quote">
+          <p class="quote__text">«دورة SQL تنتهي بستة أسئلة يقرأها من يوظّف. استخدمت اثنين منها بالحرف في أول مقابلة لي.»</p>
+          <p class="quote__by">عمر ط. · SQL للمحللين · محلل الآن في شركة توصيل</p>
+        </li>
+        <li class="quote">
+          <p class="quote__text">«أدرت حملة حقيقية بثلاثة آلاف جنيه من مال الأكاديمية قبل أن أصرف جنيهاً من مال عميل. هذا غيّر طريقة كلامي عن الميزانيات.»</p>
+          <p class="quote__by">ياسمين ح. · التسويق القائم على الأداء · مشترية إعلانات مستقلة الآن</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="faq" aria-labelledby="faq-title">
+    <div class="wrap split split--faq">
+      <div class="split__aside">
+        <h2 class="section__title" id="faq-title">أسئلة يسألها الناس قبل التقديم</h2>
+        <p class="section__note">إن لم يكن سؤالك هنا، اكتب إلى <a href="#enrol">مكتب القبول</a> وستحصل على رد من إنسان، غالباً في اليوم نفسه.</p>
+      </div>
+      <div class="accordion">
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-1-btn">
+              <span class="acc__label">هل أحتاج خبرة لأبدأ؟</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-1" role="region" aria-labelledby="faq-1-btn">
+            <p>لا. أربع دورات من الست للمبتدئين وتفترض أنك لم تفتح الأداة قبل ذلك. والدورتان المتوسطتان تطلبان مشروعاً واحداً في المجال، لا وظيفة.</p>
+          </div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">
+              <span class="acc__label">كم وقتاً تحتاج الدفعة؟</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-2" role="region" aria-labelledby="faq-2-btn" hidden>
+            <p>من خمس إلى ست ساعات أسبوعياً: جلستان مباشرتان بتسعين دقيقة، ومهمة واحدة. ومعظم المتعلمين ينفذون المهمة ليلاً أو يوم الجمعة. وكل شيء مسجل، فالجلسة الفائتة ليست أسبوعاً ضائعاً.</p>
+          </div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">
+              <span class="acc__label">هل التدريس بالعربية أم بالإنجليزية؟</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn" hidden>
+            <p>بالاثنتين، في الجلسة نفسها. الشرائح والتسجيلات بالإنجليزية لأن العمل نفسه سيكون بها، والشرح والأسئلة والتصحيح بالعربية. ويمكنك أن تجيب بأي منهما.</p>
+          </div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">
+              <span class="acc__label">وماذا لو تأخرت عن الدفعة؟</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-4" role="region" aria-labelledby="faq-4-btn" hidden>
+            <p>يمكنك إعادة أي دفعة مرة واحدة مجاناً خلال سنة. وسيخبرك مرشدك في الأسبوع الثاني إن كان الإيقاع غير مناسب، لا في النهاية.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="enrol" aria-labelledby="enrol-title">
+    <div class="wrap enrol">
+      <div class="enrol__copy">
+        <h2 class="section__title" id="enrol-title">احجز مقعدك في دفعة يناير</h2>
+        <p class="section__note">قل لنا أي دورة تريد وسنرسل المخطط والمواعيد ورابط الدفع. ولا تحتاج بطاقة لحجز المقعد، ولا يُحصّل أي مبلغ حتى تؤكد.</p>
+        <ul class="checklist">
+          <li>إنسان يرد خلال يوم عمل واحد</li>
+          <li>أسبوعان لتغيير رأيك، واسترداد كامل</li>
+          <li>تقسيط متاح في كل دورة</li>
+        </ul>
+      </div>
+      <form class="form" id="enrol-form" novalidate>
+        <div class="field">
+          <label for="f-name">الاسم الكامل</label>
+          <input type="text" id="f-name" name="name" autocomplete="name" required>
+          <p class="field__error" id="e-name" hidden>اكتب اسمك من فضلك.</p>
+        </div>
+        <div class="field">
+          <label for="f-email">البريد</label>
+          <input type="email" id="f-email" name="email" autocomplete="email" required>
+          <p class="field__error" id="e-email" hidden>يبدو البريد الإلكتروني غير مكتمل.</p>
+        </div>
+        <div class="field">
+          <label for="f-course">الدورة</label>
+          <select id="f-course" name="course" required>
+            <option value="">اختر دورة</option>
+            <option>أساسيات تصميم المنتجات</option>
+            <option>من فيجما إلى التسليم للمطوّر</option>
+            <option>تحليل البيانات بالجداول</option>
+            <option>SQL للمحللين</option>
+            <option>التسويق القائم على الأداء</option>
+            <option>أساسيات الواجهات الأمامية</option>
+            <option>العضوية الكاملة</option>
+          </select>
+          <p class="field__error" id="e-course" hidden>اختر دورة، أو اختر العضوية.</p>
+        </div>
+        <div class="field field--check">
+          <input type="checkbox" id="f-updates" name="updates">
+          <label for="f-updates">أرسلوا لي الدرس الشهري المجاني، رسالة واحدة في الشهر، ولا بريد غيرها.</label>
+        </div>
+        <button class="btn btn--accent btn--full" type="submit">احجز مقعدي</button>
+        <p class="form__note">هذه صفحة نموذجية. والنموذج لا يرسل أي شيء.</p>
+        <p class="form__success" id="form-success" role="status" hidden>شكراً لك — مقعدك محجوز. وسنرسل المخطط والمواعيد بالبريد خلال يوم عمل واحد.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<section class="section buildnote" id="build" aria-labelledby="build-title">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <h2 class="section__title" id="build-title">كيف بُنيت هذه الصفحة</h2>
+        <p class="section__note">نموذج، وليس موقع عميل: الصفحة التي تقرأها مكتوبة HTML وCSS يدوياً، مقسّمة قسماً قسماً حتى يكون لكل بلوك مقابل نظيف في ووردبريس.</p>
+      </div>
+    </div>
+    <div class="buildnote__grid">
+      <div>
+        <h3>ترتيب البلوكات</h3>
+        <ul class="buildnote__list">
+          <li><b>الترويسة</b><span>شريط ثابت، وقائمة تنقل، وزر إجراء واحد</span></li>
+          <li><b>الواجهة الأولى</b><span>عمودان، وبطاقة صورة، وبطاقة الدفعة القادمة فوقها</span></li>
+          <li><b>الدورات</b><span>شبكة تكرار من ستة عناصر، وأربع فئات، وتصفية وبحث فوريان</span></li>
+          <li><b>المنهج</b><span>أكورديون من أربعة عناصر، لكل منها قائمة دروس ومهمة</span></li>
+          <li><b>المرشدون</b><span>شبكة من ثلاث بطاقات، صورة وسطران من النص</span></li>
+          <li><b>الأسعار</b><span>جدول أسعار بثلاثة أعمدة، مع مفتاح شهري / سنوي</span></li>
+          <li><b>الشهادات</b><span>شبكة اقتباسات من ثلاثة عناصر</span></li>
+          <li><b>الأسئلة الشائعة</b><span>أكورديون بجانب مقدمة ثابتة</span></li>
+          <li><b>التسجيل</b><span>نموذج بتحقق فوري وحالة نجاح</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>ماذا يصبح كل بلوك في ووردبريس</h3>
+        <p class="section__note" style="margin-top:0;margin-bottom:16px">بطاقات الدورات نوع محتوى مخصص بأربعة حقول (المستوى، المدة، الجهد، السعر) وتصنيف للمسارات، فتأتي الشبكة والتصفية والأعداد كلها من المحتوى لا من HTML مكتوب يدوياً. والنموذج إضافة نماذج بإجراء تأكيد، ومفتاح الأسعار جدول واحد بحقلي سعر.</p>
+        <div class="buildnote__pills">
+          <span>Elementor Pro</span>
+          <span>Beaver Builder</span>
+          <span>نوع محتوى مخصص + تصنيف</span>
+          <span>Advanced Custom Fields</span>
+          <span>شبكة لوب مع تصفية بالتصنيف</span>
+          <span>ويدجت أكورديون</span>
+          <span>جدول أسعار</span>
+          <span>إضافة نماذج مع تحقق</span>
+          <span>Rank Math SEO</span>
+          <span>WP Rocket</span>
+          <span>TranslatePress (عربي / إنجليزي)</span>
+        </div>
+        <p class="buildnote__foot">الصفحة الثابتة هي طبقة التصميم. وإعادة البناء تحفظ ترتيب البلوكات نفسه، وتنقل كل بطاقة مكررة إلى لوب، وتضع النص في مكان يستطيع المحرر تغييره دون أن يمس التنسيق.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <img src="../assets/img/mark-light.svg" alt="" height="34" style="display:block;height:34px;width:auto" decoding="async">
+      <p>مسار أكاديمي · 14 عبد الخالق ثروت، وسط القاهرة</p>
+    </div>
+    <nav class="footer__nav" aria-label="تذييل الصفحة">
+      <a href="#courses">الدورات</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="#enrol">قدّم</a>
+    </nav>
+    <p class="footer__note">مسار أكاديمي مدرسة خيالية في القاهرة، بُنيت كنموذج تصميم وتنفيذ ذاتي. الأسعار والمواعيد وبيانات التواصل أمثلة توضيحية. التصميم والتنفيذ: فاطمة شاهين.</p>
+  </div>
+</footer>
+</body>
+</html>
