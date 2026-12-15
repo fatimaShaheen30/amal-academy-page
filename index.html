@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amal Academy — practical digital skills, taught in Arabic and English</title>
+<meta name="description" content="Amal Academy is an online school in Cairo teaching design, data, marketing and front-end to Arabic-speaking adults. Six-week cohorts, recorded lessons and a mentor for every learner.">
+<meta property="og:title" content="Amal Academy — practical digital skills, Cairo">
+<meta property="og:description" content="Six-week cohorts, recorded lessons and a mentor for every learner. Taught in Arabic and English.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141F3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&amp;family=Inter+Tight:wght@100..900&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="Amal Academy, back to top">
+      <span class="brand__mark" aria-hidden="true">أ</span>
+      <span class="brand__text">
+        <span class="brand__name">Amal Academy</span>
+        <span class="brand__sub">Cairo · Online</span>
+      </span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="#courses">Courses</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--accent btn--sm" href="#enrol">Apply</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="kicker">Cairo · online · new cohort every six weeks</p>
+        <h1 class="hero__title" id="hero-title">Learn the skill.<br><em>Then prove it</em><br>with work that ships.</h1>
+        <p class="hero__lede">Amal Academy runs six-week online cohorts in design, data, marketing and front-end. Live sessions twice a week, recorded so you can keep up around a job, and a mentor who reads every project you hand in.</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#courses">Browse the courses</a>
+          <a class="btn btn--ghost" href="#curriculum">See a curriculum</a>
+        </div>
+        <ul class="hero__proof">
+          <li><strong>6,400</strong> learners since 2019</li>
+          <li><strong>92%</strong> finish their cohort</li>
+          <li><strong>48</strong> working mentors</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="hero__figure">
+          <img src="https://images.pexels.com/photos/27086194/pexels-photo-27086194.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1000&amp;h=1250" alt="A learner working through a lesson on a laptop at a wooden desk, lit by a single lamp." width="1000" height="1250">
+        </figure>
+        <div class="cohort-card">
+          <p class="cohort-card__label">Next cohort</p>
+          <p class="cohort-card__date">Sunday 11 January</p>
+          <p class="cohort-card__meta">Product Design Foundations · 6 of 24 seats left</p>
+          <div class="cohort-card__bar" role="img" aria-label="Seats filling: 18 of 24 taken"><span style="width:75%"></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="stats" aria-label="Academy at a glance">
+        <div><dt>Cohorts run</dt><dd><span class="count" data-count="38">0</span></dd></div>
+        <div><dt>Hours of recorded lessons</dt><dd><span class="count" data-count="410">0</span>+</dd></div>
+        <div><dt>Projects marked by a mentor</dt><dd><span class="count" data-count="12400">0</span>+</dd></div>
+        <div><dt>Taught in</dt><dd>Arabic &amp; English</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="courses-title">Six courses, one method</h2>
+          <p class="section__note">Every course is built the same way: a short lesson, a task you do that week, then a mentor's written critique. Nothing is graded by a machine.</p>
+        </div>
+        <div class="filters">
+          <div class="chips" role="group" aria-label="Filter courses by track">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="design" aria-pressed="false">Design</button>
+            <button class="chip" type="button" data-filter="data" aria-pressed="false">Data</button>
+            <button class="chip" type="button" data-filter="marketing" aria-pressed="false">Marketing</button>
+            <button class="chip" type="button" data-filter="frontend" aria-pressed="false">Front-end</button>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">Search courses</span>
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <input type="search" id="course-search" placeholder="Search a course or a tool" autocomplete="off">
+          </label>
+        </div>
+      </div>
+
+      <p class="results" id="results" aria-live="polite">6 courses</p>
+
+      <ul class="courses" id="course-list">
+        <li class="course" data-cat="design" data-title="product design foundations figma research ui">
+          <div class="course__top">
+            <span class="tag tag--design">Design</span>
+            <span class="course__level">Beginner</span>
+          </div>
+          <h3 class="course__title">Product Design Foundations</h3>
+          <p class="course__blurb">Research, wireframes, layout and a clickable prototype — the four things an entry-level design job actually asks for.</p>
+          <dl class="course__meta">
+            <div><dt>Length</dt><dd>6 weeks</dd></div>
+            <div><dt>Effort</dt><dd>5 hrs / week</dd></div>
+            <div><dt>Mentor</dt><dd>Mariam Fouad</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">4,800 <span>EGP</span></p>
+            <button class="course__cta" type="button" data-course="Product Design Foundations">Enrol <span aria-hidden="true">→</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="design" data-title="figma handoff design system components ui kit">
+          <div class="course__top">
+            <span class="tag tag--design">Design</span>
+            <span class="course__level">Intermediate</span>
+          </div>
+          <h3 class="course__title">Figma to Handoff</h3>
+          <p class="course__blurb">Components, variants, auto layout and a handoff file a developer can build from without a single question.</p>
+          <dl class="course__meta">
+            <div><dt>Length</dt><dd>4 weeks</dd></div>
+            <div><dt>Effort</dt><dd>4 hrs / week</dd></div>
+            <div><dt>Mentor</dt><dd>Mariam Fouad</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">3,200 <span>EGP</span></p>
+            <button class="course__cta" type="button" data-course="Figma to Handoff">Enrol <span aria-hidden="true">→</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="data" data-title="data analysis spreadsheets excel sheets dashboards charts">
+          <div class="course__top">
+            <span class="tag tag--data">Data</span>
+            <span class="course__level">Beginner</span>
+          </div>
+          <h3 class="course__title">Data Analysis with Spreadsheets</h3>
+          <p class="course__blurb">Clean a messy export, build a dashboard someone can read in ten seconds, and write the three sentences that explain it.</p>
+          <dl class="course__meta">
+            <div><dt>Length</dt><dd>6 weeks</dd></div>
+            <div><dt>Effort</dt><dd>5 hrs / week</dd></div>
+            <div><dt>Mentor</dt><dd>Hassan Amin</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">4,200 <span>EGP</span></p>
+            <button class="course__cta" type="button" data-course="Data Analysis with Spreadsheets">Enrol <span aria-hidden="true">→</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="data" data-title="sql analysts queries joins databases reporting">
+          <div class="course__top">
+            <span class="tag tag--data">Data</span>
+            <span class="course__level">Intermediate</span>
+          </div>
+          <h3 class="course__title">SQL for Analysts</h3>
+          <p class="course__blurb">Select, join, group and window your way through a real warehouse, then answer six questions a hiring manager would ask.</p>
+          <dl class="course__meta">
+            <div><dt>Length</dt><dd>5 weeks</dd></div>
+            <div><dt>Effort</dt><dd>5 hrs / week</dd></div>
+            <div><dt>Mentor</dt><dd>Hassan Amin</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">4,600 <span>EGP</span></p>
+            <button class="course__cta" type="button" data-course="SQL for Analysts">Enrol <span aria-hidden="true">→</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="marketing" data-title="performance marketing ads meta google analytics campaigns">
+          <div class="course__top">
+            <span class="tag tag--marketing">Marketing</span>
+            <span class="course__level">Beginner</span>
+          </div>
+          <h3 class="course__title">Performance Marketing</h3>
+          <p class="course__blurb">Budgets, audiences, creative testing and the reporting sheet a client will actually read. Run a live campaign with a 3,000 EGP budget.</p>
+          <dl class="course__meta">
+            <div><dt>Length</dt><dd>6 weeks</dd></div>
+            <div><dt>Effort</dt><dd>6 hrs / week</dd></div>
+            <div><dt>Mentor</dt><dd>Nour El Sayed</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">5,100 <span>EGP</span></p>
+            <button class="course__cta" type="button" data-course="Performance Marketing">Enrol <span aria-hidden="true">→</span></button>
+          </div>
+        </li>
+
+        <li class="course" data-cat="frontend" data-title="front-end foundations html css javascript responsive accessibility">
+          <div class="course__top">
+            <span class="tag tag--frontend">Front-end</span>
+            <span class="course__level">Beginner</span>
+          </div>
+          <h3 class="course__title">Front-End Foundations</h3>
+          <p class="course__blurb">Semantic HTML, modern CSS layout and enough JavaScript to ship a responsive page that holds up at 360 pixels.</p>
+          <dl class="course__meta">
+            <div><dt>Length</dt><dd>10 weeks</dd></div>
+            <div><dt>Effort</dt><dd>6 hrs / week</dd></div>
+            <div><dt>Mentor</dt><dd>Youssef Karim</dd></div>
+          </dl>
+          <div class="course__foot">
+            <p class="course__price">6,400 <span>EGP</span></p>
+            <button class="course__cta" type="button" data-course="Front-End Foundations">Enrol <span aria-hidden="true">→</span></button>
+          </div>
+        </li>
+      </ul>
+
+      <p class="empty" id="empty" hidden>No course matches that search. Try “design”, “SQL” or “ads”, or <button type="button" class="linkish" id="clear-search">clear the filters</button>.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="curriculum" aria-labelledby="curriculum-title">
+    <div class="wrap split">
+      <div class="split__aside">
+        <h2 class="section__title" id="curriculum-title">What a cohort looks like from the inside</h2>
+        <p class="section__note">This is the outline for Product Design Foundations. Every course follows the same shape: a lesson, a task, a critique, repeat.</p>
+        <ul class="facts">
+          <li><strong>4</strong> modules</li>
+          <li><strong>11</strong> lessons</li>
+          <li><strong>2</strong> marked projects</li>
+          <li><strong>2</strong> live sessions a week</li>
+        </ul>
+        <a class="btn btn--ghost btn--sm" href="#enrol">Request the full outline</a>
+      </div>
+
+      <div class="accordion" id="curriculum-accordion">
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="true" aria-controls="acc-1" id="acc-1-btn">
+              <span class="acc__num">01</span>
+              <span class="acc__label">Research and problem framing</span>
+              <span class="acc__meta">2 lessons · 1 project</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-1" role="region" aria-labelledby="acc-1-btn">
+            <ul class="lessons">
+              <li><span>Interviewing five users without leading them</span><span>38 min</span></li>
+              <li><span>Turning notes into a problem statement</span><span>44 min</span></li>
+            </ul>
+            <p class="acc__task"><strong>Task:</strong> write a one-page brief for a real local business, with the evidence behind it.</p>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="acc-2" id="acc-2-btn">
+              <span class="acc__num">02</span>
+              <span class="acc__label">Layout, type and colour systems</span>
+              <span class="acc__meta">4 lessons</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-2" role="region" aria-labelledby="acc-2-btn" hidden>
+            <ul class="lessons">
+              <li><span>A spacing scale you can defend</span><span>41 min</span></li>
+              <li><span>Type pairing without a typeface addiction</span><span>52 min</span></li>
+              <li><span>Contrast, measured not eyeballed</span><span>36 min</span></li>
+              <li><span>Building the page at 360px first</span><span>47 min</span></li>
+            </ul>
+            <p class="acc__task"><strong>Task:</strong> rebuild one screen from a site you admire, then change three things and justify each.</p>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="acc-3" id="acc-3-btn">
+              <span class="acc__num">03</span>
+              <span class="acc__label">Prototyping in Figma</span>
+              <span class="acc__meta">3 lessons</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-3" role="region" aria-labelledby="acc-3-btn" hidden>
+            <ul class="lessons">
+              <li><span>Components, variants and properties</span><span>55 min</span></li>
+              <li><span>Clickable flows that test a decision</span><span>40 min</span></li>
+              <li><span>Running a five-person usability test</span><span>49 min</span></li>
+            </ul>
+            <p class="acc__task"><strong>Task:</strong> test your prototype with five people and hand in the three changes you made because of it.</p>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="acc-4" id="acc-4-btn">
+              <span class="acc__num">04</span>
+              <span class="acc__label">Handoff, critique and portfolio</span>
+              <span class="acc__meta">2 lessons · 1 project</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-4" role="region" aria-labelledby="acc-4-btn" hidden>
+            <ul class="lessons">
+              <li><span>Writing a handoff a developer can build from</span><span>43 min</span></li>
+              <li><span>Presenting work in a 20-minute critique</span><span>31 min</span></li>
+            </ul>
+            <p class="acc__task"><strong>Task:</strong> a three-page case study, written for someone who has ninety seconds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mentors" aria-labelledby="mentors-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="mentors-title">Who marks your work</h2>
+          <p class="section__note">Mentors are people who do the job now, in Cairo or remotely for companies abroad. Each one takes a maximum of eight learners a cohort.</p>
+        </div>
+      </div>
+      <ul class="mentors">
+        <li class="mentor">
+          <img src="https://images.pexels.com/photos/30004320/pexels-photo-30004320.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=800&amp;h=800" alt="Mariam Fouad, product design mentor." width="800" height="800" loading="lazy">
+          <h3 class="mentor__name">Mariam Fouad</h3>
+          <p class="mentor__role">Product designer, fintech · 9 years</p>
+          <p class="mentor__line">Teaches design and Figma. Reads every project twice before she writes the critique.</p>
+        </li>
+        <li class="mentor">
+          <img src="https://images.pexels.com/photos/38677835/pexels-photo-38677835.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=800&amp;h=800" alt="Hassan Amin, data mentor." width="800" height="800" loading="lazy">
+          <h3 class="mentor__name">Hassan Amin</h3>
+          <p class="mentor__role">Analytics lead, logistics · 11 years</p>
+          <p class="mentor__line">Teaches spreadsheets and SQL. Believes a chart with no sentence is a failed chart.</p>
+        </li>
+        <li class="mentor">
+          <img src="https://images.pexels.com/photos/36763592/pexels-photo-36763592.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=800&amp;h=800" alt="Nour El Sayed, marketing mentor." width="800" height="800" loading="lazy">
+          <h3 class="mentor__name">Nour El Sayed</h3>
+          <p class="mentor__role">Growth marketer, D2C · 7 years</p>
+          <p class="mentor__line">Teaches performance marketing. Spends your first session on the budget sheet, not the ads.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="section__head section__head--center">
+        <h2 class="section__title" id="pricing-title">Pay per course, or join the whole academy</h2>
+        <p class="section__note">Prices in Egyptian pounds. Instalments over three months at no extra cost. Nothing renews on its own.</p>
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button class="toggle__btn is-active" type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+          <button class="toggle__btn" type="button" data-period="annual" aria-pressed="false">Annual <span class="toggle__save">save 20%</span></button>
+        </div>
+      </div>
+
+      <div class="plans">
+        <div class="plan">
+          <p class="plan__label">Single course</p>
+          <p class="plan__price"><span class="plan__amount">4,800</span> <span class="plan__unit">EGP, once</span></p>
+          <p class="plan__note">One cohort, one mentor, one marked portfolio project.</p>
+          <ul class="plan__list">
+            <li>Six weeks of live sessions</li>
+            <li>Recordings for twelve months</li>
+            <li>Two marked projects</li>
+            <li>Certificate on completion</li>
+          </ul>
+          <a class="btn btn--ghost btn--full" href="#enrol">Choose a course</a>
+        </div>
+
+        <div class="plan plan--featured">
+          <p class="plan__badge">Most chosen</p>
+          <p class="plan__label">All-access membership</p>
+          <p class="plan__price"><span class="plan__amount" data-monthly="2,900" data-annual="2,320">2,900</span> <span class="plan__unit">EGP / month</span></p>
+          <p class="plan__note" data-monthly="Cancel any month, keep every recording you have unlocked." data-annual="Billed once a year at 27,840 EGP. Two months free.">Cancel any month, keep every recording you have unlocked.</p>
+          <ul class="plan__list">
+            <li>Every course, every cohort</li>
+            <li>Priority seats, two weeks early</li>
+            <li>Monthly portfolio review with a mentor</li>
+            <li>Private channel for job leads</li>
+          </ul>
+          <a class="btn btn--accent btn--full" href="#enrol">Join the academy</a>
+        </div>
+
+        <div class="plan">
+          <p class="plan__label">Teams</p>
+          <p class="plan__price"><span class="plan__amount">3,900</span> <span class="plan__unit">EGP / seat</span></p>
+          <p class="plan__note">Five seats or more, invoiced in EGP or USD.</p>
+          <ul class="plan__list">
+            <li>Any course in the catalogue</li>
+            <li>Shared progress report for the manager</li>
+            <li>One private workshop per quarter</li>
+            <li>Arabic or English delivery</li>
+          </ul>
+          <a class="btn btn--ghost btn--full" href="#enrol">Talk to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="stories-title">What learners do next</h2>
+          <p class="section__note">Three of the 6,400. Names used with permission.</p>
+        </div>
+      </div>
+      <ul class="quotes">
+        <li class="quote">
+          <p class="quote__text">“I had a portfolio of screens with no thinking behind them. The critique weeks were uncomfortable and they are the reason I got the interview.”</p>
+          <p class="quote__by">Salma R. · Product Design Foundations · now junior designer at a Cairo agency</p>
+        </li>
+        <li class="quote">
+          <p class="quote__text">“The SQL course ends with six questions and a hiring manager reading your answers. I used two of them word for word in my first interview.”</p>
+          <p class="quote__by">Omar T. · SQL for Analysts · now analyst at a delivery company</p>
+        </li>
+        <li class="quote">
+          <p class="quote__text">“I ran a real campaign with 3,000 EGP of the academy's money before I ever spent a client's. That changed how I talk about budgets.”</p>
+          <p class="quote__by">Yasmin H. · Performance Marketing · now freelance media buyer</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="faq" aria-labelledby="faq-title">
+    <div class="wrap split split--faq">
+      <div class="split__aside">
+        <h2 class="section__title" id="faq-title">Questions people ask before they apply</h2>
+        <p class="section__note">If yours is not here, write to <a href="#enrol">the admissions desk</a> and you will get an answer from a person, usually the same day.</p>
+      </div>
+      <div class="accordion">
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-1-btn">
+              <span class="acc__label">Do I need experience to start?</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-1" role="region" aria-labelledby="faq-1-btn">
+            <p>No. Four of the six courses are beginner level and assume you have never opened the tool. The two intermediate courses ask for one project in the field, not a job.</p>
+          </div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">
+              <span class="acc__label">How much time does a cohort take?</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-2" role="region" aria-labelledby="faq-2-btn" hidden>
+            <p>Five to six hours a week: two live sessions of ninety minutes and one task. Most learners do the task at night or on Friday. Everything is recorded, so a missed session is not a lost week.</p>
+          </div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">
+              <span class="acc__label">Is it taught in Arabic or English?</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn" hidden>
+            <p>Both, in the same session. Slides and recordings are in English because that is what the work will be in, and the explanation, the questions and the critique are in Arabic. You can answer in either.</p>
+          </div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__head">
+            <button class="acc__button" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">
+              <span class="acc__label">What happens if I fall behind?</span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="faq-4" role="region" aria-labelledby="faq-4-btn" hidden>
+            <p>You can repeat any cohort once, free, within a year. Your mentor will also tell you in week two if the pace looks wrong, rather than at the end.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="enrol" aria-labelledby="enrol-title">
+    <div class="wrap enrol">
+      <div class="enrol__copy">
+        <h2 class="section__title" id="enrol-title">Hold a seat in the January cohort</h2>
+        <p class="section__note">Tell us which course you want and we will send the outline, the dates and a payment link. No card needed to hold a seat, and nothing is charged until you confirm.</p>
+        <ul class="checklist">
+          <li>A human replies within one working day</li>
+          <li>Two weeks to change your mind, full refund</li>
+          <li>Instalments available on every course</li>
+        </ul>
+      </div>
+      <form class="form" id="enrol-form" novalidate>
+        <div class="field">
+          <label for="f-name">Full name</label>
+          <input type="text" id="f-name" name="name" autocomplete="name" required>
+          <p class="field__error" id="e-name" hidden>Please write your name.</p>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input type="email" id="f-email" name="email" autocomplete="email" required>
+          <p class="field__error" id="e-email" hidden>That email does not look complete.</p>
+        </div>
+        <div class="field">
+          <label for="f-course">Course</label>
+          <select id="f-course" name="course" required>
+            <option value="">Choose a course</option>
+            <option>Product Design Foundations</option>
+            <option>Figma to Handoff</option>
+            <option>Data Analysis with Spreadsheets</option>
+            <option>SQL for Analysts</option>
+            <option>Performance Marketing</option>
+            <option>Front-End Foundations</option>
+            <option>All-access membership</option>
+          </select>
+          <p class="field__error" id="e-course" hidden>Pick a course, or choose the membership.</p>
+        </div>
+        <div class="field field--check">
+          <input type="checkbox" id="f-updates" name="updates">
+          <label for="f-updates">Send me the free monthly lesson, one email a month, no other mail.</label>
+        </div>
+        <button class="btn btn--accent btn--full" type="submit">Hold my seat</button>
+        <p class="form__note">This is a sample page. The form does not send anything.</p>
+        <p class="form__success" id="form-success" role="status" hidden>Thank you — your seat is held. We will email the outline and the dates within one working day.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<section class="section buildnote" id="build" aria-labelledby="build-title">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <h2 class="section__title" id="build-title">How this page is built</h2>
+        <p class="section__note">A sample, not a client site: the page you are reading is hand-written HTML and CSS, laid out section by section so each block has a clean WordPress equivalent.</p>
+      </div>
+    </div>
+    <div class="buildnote__grid">
+      <div>
+        <h3>The block order</h3>
+        <ul class="buildnote__list">
+          <li><b>Header</b><span>Sticky bar, nav, single call to action</span></li>
+          <li><b>Hero</b><span>Two columns, image card, next-cohort overlay</span></li>
+          <li><b>Courses</b><span>Loop grid of six items, four categories, live filter and search</span></li>
+          <li><b>Curriculum</b><span>Accordion, four items, each with a lesson list and a task</span></li>
+          <li><b>Mentors</b><span>Three-card grid, image plus two lines of copy</span></li>
+          <li><b>Pricing</b><span>Three-column price table with a monthly / annual toggle</span></li>
+          <li><b>Stories</b><span>Quote grid, three items</span></li>
+          <li><b>FAQ</b><span>Accordion beside a sticky intro</span></li>
+          <li><b>Enrol</b><span>Form with inline validation and a success state</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>What each block becomes in WordPress</h3>
+        <p class="section__note" style="margin-top:0;margin-bottom:16px">Course cards are a custom post type with four fields (level, length, effort, price) and a track taxonomy, so the grid, the filters and the counts all come from content, not from hand-written markup. The form is a form plugin with a confirmation action, and the pricing toggle is one price table with two price fields.</p>
+        <div class="buildnote__pills">
+          <span>Elementor Pro</span>
+          <span>Beaver Builder</span>
+          <span>Custom post type + taxonomy</span>
+          <span>Advanced Custom Fields</span>
+          <span>Loop grid with taxonomy filter</span>
+          <span>Accordion widget</span>
+          <span>Price table</span>
+          <span>Form plugin with validation</span>
+          <span>Rank Math SEO</span>
+          <span>WP Rocket</span>
+          <span>TranslatePress (AR / EN)</span>
+        </div>
+        <p class="buildnote__foot">The static page is the design layer. The rebuild keeps the same block order, moves every repeated card into a loop, and puts the copy where an editor can change it without touching layout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <span class="brand__mark brand__mark--sm" aria-hidden="true">أ</span>
+      <p>Amal Academy · 14 Abdel Khalek Tharwat, Downtown Cairo</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#courses">Courses</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#enrol">Apply</a>
+    </nav>
+    <p class="footer__note">Amal Academy is a fictional academy in Cairo, built as a self-initiated design-to-code sample. Prices, dates and contact details are placeholders. Design and build: Fatima Shaheen.</p>
+  </div>
+</footer>
+</body>
+</html>
